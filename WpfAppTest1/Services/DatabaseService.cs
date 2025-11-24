@@ -5,6 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using WpfAppTest1.Models;
 using System.Data.SQLite;
+using WpfApp1.Models;
 
 namespace WpfApp1.Services
 {
@@ -67,6 +68,45 @@ namespace WpfApp1.Services
                     }
                 }
                 return users;
+            }
+        }
+
+        /// <summary>
+        /// メッセージのリストを取得します。
+        /// </summary>
+        /// <returns>メッセージのリストを返します。</returns>
+        public List<Message> GetMessages()
+        {
+            // メッセージのリストを初期化
+            var messages = new List<Message>();
+
+            // DBのコネクションを生成
+            using (var conn = new SQLiteConnection(_connectionString))
+            {
+                conn.Open();
+
+                // sqlを作成
+                string sql = "SELECT MessageID, Sender, Content, CreatedAt FROM Messages";
+
+                // SQLiteCommandを生成
+                using (var cmd = new SQLiteCommand(sql, conn))
+                // SQLiteDataReaderを生成
+                using (var reader = cmd.ExecuteReader())
+                {
+                    // DBを1行ずつ読み込み
+                    while (reader.Read())
+                    {
+                        // メッセージリストにデータを追加
+                        messages.Add(new Message
+                        {
+                            MessageID = reader.GetInt32(0),
+                            Sender = reader.GetString(1),
+                            Content = reader.GetString(2),
+                            CreatedAt = DateTime.Parse(reader.GetString(3))
+                        });
+                    }
+                }
+                return messages;
             }
         }
         #endregion
