@@ -3,7 +3,23 @@
   "WorkspaceRootPath": "C:\\work\\02\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|c:\\work\\02\\wpfapptest1\\models\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|c:\\work\\02\\wpfapptest1\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|solutionrelative:wpfapptest1\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|c:\\work\\02\\wpfapptest1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|solutionrelative:wpfapptest1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|c:\\work\\02\\wpfapptest1\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|solutionrelative:wpfapptest1\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|C:\\work\\02\\wpfapptest1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|solutionrelative:wpfapptest1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|C:\\work\\02\\wpfapptest1\\models\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67ED76B7-7515-4341-AE72-A367872D394E}|WpfAppTest1\\WpfAppTest1.csproj|solutionrelative:wpfapptest1\\models\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -19,12 +35,64 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "NLog.config",
+              "DocumentMoniker": "C:\\work\\02\\WpfAppTest1\\NLog.config",
+              "RelativeDocumentMoniker": "WpfAppTest1\\NLog.config",
+              "ToolTip": "C:\\work\\02\\WpfAppTest1\\NLog.config",
+              "RelativeToolTip": "WpfAppTest1\\NLog.config",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-24T01:33:20.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\work\\02\\WpfAppTest1\\packages.config",
+              "RelativeDocumentMoniker": "WpfAppTest1\\packages.config",
+              "ToolTip": "C:\\work\\02\\WpfAppTest1\\packages.config",
+              "RelativeToolTip": "WpfAppTest1\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-24T01:32:24.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\work\\02\\WpfAppTest1\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "WpfAppTest1\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\work\\02\\WpfAppTest1\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "WpfAppTest1\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAMwCkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:06:35.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\work\\02\\WpfAppTest1\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "WpfAppTest1\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\work\\02\\WpfAppTest1\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "WpfAppTest1\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAD4v0YAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:59:22.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Constants.cs",
               "DocumentMoniker": "C:\\work\\02\\WpfAppTest1\\Models\\Constants.cs",
               "RelativeDocumentMoniker": "WpfAppTest1\\Models\\Constants.cs",
               "ToolTip": "C:\\work\\02\\WpfAppTest1\\Models\\Constants.cs",
               "RelativeToolTip": "WpfAppTest1\\Models\\Constants.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-24T00:59:05.198Z",
               "EditorCaption": ""
