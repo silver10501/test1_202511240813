@@ -11,6 +11,11 @@ namespace WpfApp1.Models
     /// </summary>
     public static class Constants
     {
+        #region Properties
+        /// <summary>
+        /// DBのフルパス
+        /// </summary>
         public static readonly string DbPath = @"C:\rdbms\mydatabase.db";
+        #endregion
     }
 }

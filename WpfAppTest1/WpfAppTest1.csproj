@@ -107,6 +107,7 @@
     </Compile>
     <Compile Include="Bootstrapper.cs" />
     <Compile Include="IMyService.cs" />
+    <Compile Include="Models\Constants.cs" />
     <Compile Include="ViewModels\MainViewModel.cs" />
     <Compile Include="Services\DatabaseService.cs" />
     <Compile Include="Views\MainView.xaml.cs">
